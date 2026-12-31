@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv generator-info-name="rare-IPTV-IT-EPG" date="20261230">
+<tv generator-info-name="rare-IPTV-IT-EPG" date="20261231">
   <channel id="Telefriuli.it">
     <display-name lang="it">Telefriuli</display-name>
     <icon src="https://i.imgur.com/He3uCs6.png" />
@@ -24,525 +24,46 @@
     <display-name lang="it">TV12 Medianordest</display-name>
     <icon src="https://tv12.medianordest.it/wp-content/uploads/2024/02/logo_sito_tv12.png" />
   </channel>
-  <programme start="20261230010000 +0100" stop="20261230023000 +0100" channel="RaiItalia.it">
-    <title lang="it">Documentario 1TV: In punta di fioretto</title>
-  </programme>
-  <programme start="20261230023000 +0100" stop="20261230063000 +0100" channel="RaiItalia.it">
-    <title lang="it">TG Rai News</title>
-  </programme>
-  <programme start="20261230050000 +0100" stop="20261230052900 +0100" channel="TV12.it">
-    <title lang="it">TG UDINE</title>
-  </programme>
-  <programme start="20261230052900 +0100" stop="20261230053400 +0100" channel="TV12.it">
-    <title lang="it">TV12 METEO</title>
-  </programme>
-  <programme start="20261230053000 +0100" stop="20261230055300 +0100" channel="TV12.it">
-    <title lang="it">TG REGIONALE</title>
-  </programme>
-  <programme start="20261230055300 +0100" stop="20261230055800 +0100" channel="TV12.it">
-    <title lang="it">TV12 METEO</title>
-  </programme>
-  <programme start="20261230055600 +0100" stop="20261230060100 +0100" channel="TV12.it">
-    <title lang="it">IDEA IN TAVOLA</title>
-    <desc lang="it">TANTE RICETTE GUSTOSE PER OGNI OCCASIONE ASSIEME ALLO CHEF MAURIZIO PECCOLO</desc>
-  </programme>
-  <programme start="20261230060100 +0100" stop="20261230062700 +0100" channel="TV12.it">
-    <title lang="it">A TUTTO CAMPO FVG</title>
-    <desc lang="it">A TUTTO CAMPO FVG Speciale campionato calcio dilettanti</desc>
-  </programme>
-  <programme start="20261230062000 +0100" stop="20261230063000 +0100" channel="Telefriuli.it">
-    <title lang="it">Un pinsir par vuè</title>
-  </programme>
-  <programme start="20261230062700 +0100" stop="20261230064100 +0100" channel="TV12.it">
-    <title lang="it">ANZIANI IN MOVIMENTO</title>
-  </programme>
-  <programme start="20261230063000 +0100" stop="20261230070000 +0100" channel="RaiItalia.it">
-    <title lang="it">Il meglio di Geo</title>
-  </programme>
-  <programme start="20261230063000 +0100" stop="20261230073000 +0100" channel="Telefriuli.it">
-    <title lang="it">News, cappuccino e brioche –diretta</title>
-  </programme>
-  <programme start="20261230064100 +0100" stop="20261230065600 +0100" channel="TV12.it">
-    <title lang="it">TG PORDENONE</title>
-  </programme>
-  <programme start="20261230065600 +0100" stop="20261230070100 +0100" channel="TV12.it">
-    <title lang="it">TV12 METEO</title>
-  </programme>
-  <programme start="20261230065900 +0100" stop="20261230073000 +0100" channel="TV12.it">
-    <title lang="it">TG UDINE</title>
-  </programme>
-  <programme start="20261230070000 +0100" stop="20261230071500 +0100" channel="RaiItalia.it">
-    <title lang="it">TG1</title>
-  </programme>
-  <programme start="20261230070000 +0100" stop="20261230080000 +0100" channel="IuniorTV.it">
-    <title lang="it">CARTOONS STORY</title>
-  </programme>
-  <programme start="20261230071500 +0100" stop="20261230080000 +0100" channel="RaiItalia.it">
-    <title lang="it">1Mattina News</title>
-  </programme>
-  <programme start="20261230073000 +0100" stop="20261230080700 +0100" channel="TV12.it">
-    <title lang="it">SANTA MESSA DA MOTTA DI LIVENZA</title>
-    <desc lang="it">SANTA MESSA IN DIRETTA DAL SANTUARIO DELLA MADONNA DEI MIRACOLI DI MOTTA DI LIVENZA</desc>
-  </programme>
-  <programme start="20261230073000 +0100" stop="20261230082000 +0100" channel="Telefriuli.it">
-    <title lang="it">Meteo</title>
-  </programme>
-  <programme start="20261230080000 +0100" stop="20261230083000 +0100" channel="IuniorTV.it">
-    <title lang="it">80 NOSTALGIA - Sigle TV</title>
-  </programme>
-  <programme start="20261230080000 +0100" stop="20261230083000 +0100" channel="RaiItalia.it">
-    <title lang="it">TG1</title>
-  </programme>
-  <programme start="20261230080700 +0100" stop="20261230081500 +0100" channel="TV12.it">
-    <title lang="it">TV12 METEO</title>
-  </programme>
-  <programme start="20261230081500 +0100" stop="20261230100000 +0100" channel="TV12.it">
-    <title lang="it">SVEGLIA FRIULI</title>
-    <desc lang="it">Sveglia Friuli! La rassegna stampa con ospiti, collegamenti e telefonate del pubblico. Per intervenire in diretta telefonare allo 0432/1637951</desc>
-  </programme>
-  <programme start="20261230082000 +0100" stop="20261230083000 +0100" channel="Telefriuli.it">
-    <title lang="it">Un pinsir par vuè</title>
-  </programme>
-  <programme start="20261230083000 +0100" stop="20261230085500 +0100" channel="IuniorTV.it">
-    <title lang="it">SIGLE E CANZONI TV</title>
-  </programme>
-  <programme start="20261230083000 +0100" stop="20261230093000 +0100" channel="Telefriuli.it">
-    <title lang="it">News, cappuccino e brioche</title>
-  </programme>
-  <programme start="20261230083000 +0100" stop="20261230094500 +0100" channel="RaiItalia.it">
-    <title lang="it">UnoMattina</title>
-  </programme>
-  <programme start="20261230085500 +0100" stop="20261230090000 +0100" channel="IuniorTV.it">
-    <title lang="it">OROSCOPO</title>
-  </programme>
-  <programme start="20261230090000 +0100" stop="20261230093000 +0100" channel="IuniorTV.it">
-    <title lang="it">CARTONI ANIMATI - KABOOM</title>
-  </programme>
-  <programme start="20261230093000 +0100" stop="20261230094500 +0100" channel="Telefriuli.it">
-    <title lang="it">Meteo</title>
-  </programme>
-  <programme start="20261230093000 +0100" stop="20261230100000 +0100" channel="IuniorTV.it">
-    <title lang="it">CARTONI ANIMATI - KABOOM</title>
-  </programme>
-  <programme start="20261230094500 +0100" stop="20261230110000 +0100" channel="Telefriuli.it">
-    <title lang="it">Goal FVG</title>
-  </programme>
-  <programme start="20261230094500 +0100" stop="20261230114500 +0100" channel="RaiItalia.it">
-    <title lang="it">Storie Italiane</title>
-  </programme>
-  <programme start="20261230100000 +0100" stop="20261230100500 +0100" channel="TV12.it">
-    <title lang="it">TV12 METEO</title>
-  </programme>
-  <programme start="20261230100000 +0100" stop="20261230103000 +0100" channel="IuniorTV.it">
-    <title lang="it">CARTONI ANIMATI - KABOOM</title>
-  </programme>
-  <programme start="20261230100100 +0100" stop="20261230101900 +0100" channel="TV12.it">
-    <title lang="it">ANZIANI IN MOVIMENTO</title>
-  </programme>
-  <programme start="20261230101900 +0100" stop="20261230104400 +0100" channel="TV12.it">
-    <title lang="it">A TUTTO CAMPO FVG</title>
-    <desc lang="it">A TUTTO CAMPO FVG Speciale campionato calcio dilettanti</desc>
-  </programme>
-  <programme start="20261230103000 +0100" stop="20261230110000 +0100" channel="IuniorTV.it">
-    <title lang="it">CARTONI ANIMATI - KABOOM</title>
-  </programme>
-  <programme start="20261230104400 +0100" stop="20261230105000 +0100" channel="TV12.it">
-    <title lang="it">RICETTE DA GOAL</title>
-    <desc lang="it">Cucinare assieme ai grandi chef del Friuli</desc>
-  </programme>
-  <programme start="20261230105000 +0100" stop="20261230110400 +0100" channel="TV12.it">
-    <title lang="it">UDINESE STORY</title>
-  </programme>
-  <programme start="20261230110000 +0100" stop="20261230112000 +0100" channel="IuniorTV.it">
-    <title lang="it">TELEFILM STORY</title>
-  </programme>
-  <programme start="20261230110000 +0100" stop="20261230120000 +0100" channel="Telefriuli.it">
-    <title lang="it">Focus – conf. Stampa fine anno Pres. Fedriga –diretta</title>
-  </programme>
-  <programme start="20261230110400 +0100" stop="20261230113200 +0100" channel="TV12.it">
-    <title lang="it">BORGO ITALIA</title>
-    <desc lang="it">BorgoItalia è il format televisivo dedicato al patrimonio paesaggistico, storico-artistico ed antropologico del nostro Paese, con particolare attenzione al Dimenticato/Perduto, l’Unico e il Raro.</desc>
-  </programme>
-  <programme start="20261230112000 +0100" stop="20261230113000 +0100" channel="IuniorTV.it">
-    <title lang="it">IERI E OGGI</title>
-  </programme>
-  <programme start="20261230113000 +0100" stop="20261230115000 +0100" channel="IuniorTV.it">
-    <title lang="it">DOCUMENTARIO</title>
-  </programme>
-  <programme start="20261230113200 +0100" stop="20261230114600 +0100" channel="TV12.it">
-    <title lang="it">CASA PAPPAGALLO</title>
-    <desc lang="it">Benvenuti a casa mia! Tutte le ricette che mi hanno colpito e che ho scelto di condividere con voi. – Luca Pappagallo</desc>
-  </programme>
-  <programme start="20261230114500 +0100" stop="20261230121500 +0100" channel="RaiItalia.it">
-    <title lang="it">Documentario</title>
-  </programme>
-  <programme start="20261230114600 +0100" stop="20261230120000 +0100" channel="TV12.it">
-    <title lang="it">ANZIANI IN MOVIMENTO</title>
-  </programme>
-  <programme start="20261230115000 +0100" stop="20261230120000 +0100" channel="IuniorTV.it">
-    <title lang="it">AROUND THE MUSIC con NEARCO - INFORMAZIONE</title>
-  </programme>
-  <programme start="20261230120000 +0100" stop="20261230123000 +0100" channel="IuniorTV.it">
-    <title lang="it">SUPER RICHIESTE</title>
-  </programme>
-  <programme start="20261230120000 +0100" stop="20261230123000 +0100" channel="Telefriuli.it">
-    <title lang="it">Messede che si tache</title>
-  </programme>
-  <programme start="20261230120000 +0100" stop="20261230124500 +0100" channel="TV12.it">
-    <title lang="it">TG FRIULI IN DIRETTA</title>
-    <desc lang="it">Le notizie in diretta, tutto ciò che accade, quando succede</desc>
-  </programme>
-  <programme start="20261230121500 +0100" stop="20261230130000 +0100" channel="RaiItalia.it">
-    <title lang="it">Il Club - Canzoni sottopelle - Aiello e Bravi</title>
-  </programme>
-  <programme start="20261230123000 +0100" stop="20261230124000 +0100" channel="IuniorTV.it">
-    <title lang="it">I BON BON DI LETY</title>
-  </programme>
-  <programme start="20261230123000 +0100" stop="20261230124500 +0100" channel="Telefriuli.it">
-    <title lang="it">Telegiornale FVG – diretta</title>
-  </programme>
-  <programme start="20261230124000 +0100" stop="20261230130000 +0100" channel="IuniorTV.it">
-    <title lang="it">QUELLI ERAN GIORNI</title>
-  </programme>
-  <programme start="20261230124500 +0100" stop="20261230125000 +0100" channel="TV12.it">
-    <title lang="it">TV12 METEO</title>
-  </programme>
-  <programme start="20261230124500 +0100" stop="20261230131500 +0100" channel="Telefriuli.it">
-    <title lang="it">A voi la linea – diretta</title>
-  </programme>
-  <programme start="20261230124900 +0100" stop="20261230134500 +0100" channel="TV12.it">
-    <title lang="it">TG FRIULI IN DIRETTA</title>
-    <desc lang="it">Le notizie in diretta, tutto ciò che accade, quando succede</desc>
-  </programme>
-  <programme start="20261230130000 +0100" stop="20261230133000 +0100" channel="IuniorTV.it">
-    <title lang="it">CARTONI ANIMATI - KABOOM</title>
-  </programme>
-  <programme start="20261230130000 +0100" stop="20261230133000 +0100" channel="RaiItalia.it">
-    <title lang="it">TG2</title>
-  </programme>
-  <programme start="20261230131500 +0100" stop="20261230141500 +0100" channel="Telefriuli.it">
-    <title lang="it">Italpress</title>
-  </programme>
-  <programme start="20261230133000 +0100" stop="20261230134500 +0100" channel="RaiItalia.it">
-    <title lang="it">TG Sport</title>
-  </programme>
-  <programme start="20261230133000 +0100" stop="20261230140000 +0100" channel="IuniorTV.it">
-    <title lang="it">CARTONI ANIMATI - KABOOM</title>
-  </programme>
-  <programme start="20261230134500 +0100" stop="20261230140000 +0100" channel="RaiItalia.it">
-    <title lang="it">Rubriche TG2</title>
-  </programme>
-  <programme start="20261230134500 +0100" stop="20261230143600 +0100" channel="TV12.it">
-    <title lang="it">TAG IN COMUNE</title>
-  </programme>
-  <programme start="20261230140000 +0100" stop="20261230143000 +0100" channel="IuniorTV.it">
-    <title lang="it">CARTONI ANIMATI - KABOOM</title>
-  </programme>
-  <programme start="20261230140000 +0100" stop="20261230151500 +0100" channel="RaiItalia.it">
-    <title lang="it">Il meglio di… È sempre mezzogiorno</title>
-  </programme>
-  <programme start="20261230141500 +0100" stop="20261230143000 +0100" channel="Telefriuli.it">
-    <title lang="it">Telegiornale FVG</title>
-  </programme>
-  <programme start="20261230143000 +0100" stop="20261230150000 +0100" channel="IuniorTV.it">
-    <title lang="it">CARTONI ANIMATI - KABOOM</title>
-  </programme>
-  <programme start="20261230143000 +0100" stop="20261230160000 +0100" channel="Telefriuli.it">
-    <title lang="it">Lo scrigno</title>
-  </programme>
-  <programme start="20261230143600 +0100" stop="20261230162100 +0100" channel="TV12.it">
-    <title lang="it">TG FRIULI IN DIRETTA – R</title>
-    <desc lang="it">Le notizie in diretta, tutto ciò che accade, quando succede</desc>
-  </programme>
-  <programme start="20261230150000 +0100" stop="20261230160000 +0100" channel="IuniorTV.it">
-    <title lang="it">CARTOONS STORY</title>
-  </programme>
-  <programme start="20261230151500 +0100" stop="20261230153000 +0100" channel="RaiItalia.it">
-    <title lang="it">TGR Leonardo</title>
-  </programme>
-  <programme start="20261230153000 +0100" stop="20261230160000 +0100" channel="RaiItalia.it">
-    <title lang="it">Italiana 2026 6ª puntata</title>
-  </programme>
-  <programme start="20261230160000 +0100" stop="20261230162500 +0100" channel="IuniorTV.it">
-    <title lang="it">TELEFILM STORY</title>
-  </programme>
-  <programme start="20261230160000 +0100" stop="20261230163000 +0100" channel="RaiItalia.it">
-    <title lang="it">Udienza Papale</title>
-  </programme>
-  <programme start="20261230160000 +0100" stop="20261230163000 +0100" channel="Telefriuli.it">
-    <title lang="it">Telefruts – cartoni animati</title>
-  </programme>
-  <programme start="20261230162100 +0100" stop="20261230162600 +0100" channel="TV12.it">
-    <title lang="it">CASA PAPPAGALLO</title>
-    <desc lang="it">Benvenuti a casa mia! Tutte le ricette che mi hanno colpito e che ho scelto di condividere con voi. – Luca Pappagallo</desc>
-  </programme>
-  <programme start="20261230162500 +0100" stop="20261230163000 +0100" channel="IuniorTV.it">
-    <title lang="it">AROUND THE MUSIC con NEARCO - INFORMAZIONE</title>
-  </programme>
-  <programme start="20261230162600 +0100" stop="20261230172500 +0100" channel="TV12.it">
-    <title lang="it">TERZO TEMPO</title>
-  </programme>
-  <programme start="20261230163000 +0100" stop="20261230164500 +0100" channel="RaiItalia.it">
-    <title lang="it">Cartoni Animati</title>
-  </programme>
-  <programme start="20261230163000 +0100" stop="20261230164500 +0100" channel="Telefriuli.it">
-    <title lang="it">Tg flash</title>
-  </programme>
-  <programme start="20261230163000 +0100" stop="20261230170000 +0100" channel="IuniorTV.it">
-    <title lang="it">ORAMUSICA</title>
-  </programme>
-  <programme start="20261230164500 +0100" stop="20261230170000 +0100" channel="RaiItalia.it">
-    <title lang="it">TG1</title>
-  </programme>
-  <programme start="20261230164500 +0100" stop="20261230171500 +0100" channel="Telefriuli.it">
-    <title lang="it">Effemotori</title>
-  </programme>
-  <programme start="20261230170000 +0100" stop="20261230171500 +0100" channel="IuniorTV.it">
-    <title lang="it">DUE CHIACCHIERE CON MARIAGRAZIA CUCCHI - RUBRICA LETTERARIA</title>
-  </programme>
-  <programme start="20261230170000 +0100" stop="20261230184500 +0100" channel="RaiItalia.it">
-    <title lang="it">Fiction: Un'altra vita 3ª puntata</title>
-  </programme>
-  <programme start="20261230171500 +0100" stop="20261230180500 +0100" channel="Telefriuli.it">
-    <title lang="it">Rugby Magazine</title>
-  </programme>
-  <programme start="20261230171500 +0100" stop="20261230182500 +0100" channel="IuniorTV.it">
-    <title lang="it">CARTOONS STORY</title>
-  </programme>
-  <programme start="20261230172500 +0100" stop="20261230175200 +0100" channel="TV12.it">
-    <title lang="it">PRIMEDONNE</title>
-    <desc lang="it">PRIMEDONNE, Giorgia Bortolossi incontra le grandi donne del Friuli Venezia Giulia</desc>
-  </programme>
-  <programme start="20261230175200 +0100" stop="20261230181000 +0100" channel="TV12.it">
-    <title lang="it">ANZIANI IN MOVIMENTO</title>
-  </programme>
-  <programme start="20261230180500 +0100" stop="20261230181500 +0100" channel="Telefriuli.it">
-    <title lang="it">Vaghe Frontiere</title>
-  </programme>
-  <programme start="20261230181000 +0100" stop="20261230182500 +0100" channel="TV12.it">
-    <title lang="it">TG PORDENONE</title>
-    <desc lang="it">TG PORDENONE</desc>
-  </programme>
-  <programme start="20261230181500 +0100" stop="20261230190000 +0100" channel="Telefriuli.it">
-    <title lang="it">Sportello Pensionati – diretta</title>
-  </programme>
-  <programme start="20261230182500 +0100" stop="20261230183000 +0100" channel="TV12.it">
-    <title lang="it">TV12 METEO</title>
-  </programme>
-  <programme start="20261230182500 +0100" stop="20261230183500 +0100" channel="IuniorTV.it">
-    <title lang="it">I BON BON DI LETY</title>
-  </programme>
-  <programme start="20261230183000 +0100" stop="20261230185300 +0100" channel="TV12.it">
-    <title lang="it">TG REGIONALE</title>
-  </programme>
-  <programme start="20261230183500 +0100" stop="20261230190000 +0100" channel="IuniorTV.it">
-    <title lang="it">TELEFILM STORY</title>
-  </programme>
-  <programme start="20261230184500 +0100" stop="20261230200000 +0100" channel="RaiItalia.it">
-    <title lang="it">L'Eredità</title>
-  </programme>
-  <programme start="20261230185300 +0100" stop="20261230185900 +0100" channel="TV12.it">
-    <title lang="it">TV12 METEO</title>
-  </programme>
-  <programme start="20261230185900 +0100" stop="20261230192700 +0100" channel="TV12.it">
-    <title lang="it">TG UDINE</title>
-  </programme>
-  <programme start="20261230190000 +0100" stop="20261230193000 +0100" channel="IuniorTV.it">
-    <title lang="it">TELEFILM STORY</title>
-  </programme>
-  <programme start="20261230190000 +0100" stop="20261230193000 +0100" channel="Telefriuli.it">
-    <title lang="it">Telegiornale FVG – diretta</title>
-  </programme>
-  <programme start="20261230192700 +0100" stop="20261230193200 +0100" channel="TV12.it">
-    <title lang="it">TV12 METEO</title>
-  </programme>
-  <programme start="20261230192900 +0100" stop="20261230200100 +0100" channel="TV12.it">
-    <title lang="it">A TUTTO CAMPO FVG</title>
-    <desc lang="it">A TUTTO CAMPO FVG Speciale campionato calcio dilettanti</desc>
-  </programme>
-  <programme start="20261230193000 +0100" stop="20261230193500 +0100" channel="Telefriuli.it">
-    <title lang="it">Sport FVG – diretta</title>
-  </programme>
-  <programme start="20261230193000 +0100" stop="20261230200000 +0100" channel="IuniorTV.it">
-    <title lang="it">SUPER RICHIESTE</title>
-  </programme>
-  <programme start="20261230193500 +0100" stop="20261230194500 +0100" channel="Telefriuli.it">
-    <title lang="it">Meteo</title>
-  </programme>
-  <programme start="20261230194500 +0100" stop="20261230201500 +0100" channel="Telefriuli.it">
-    <title lang="it">Screenshot</title>
-  </programme>
-  <programme start="20261230200000 +0100" stop="20261230203000 +0100" channel="RaiItalia.it">
-    <title lang="it">TG1</title>
-  </programme>
-  <programme start="20261230200000 +0100" stop="20261230210000 +0100" channel="IuniorTV.it">
-    <title lang="it">CARTOONS STORY</title>
-  </programme>
-  <programme start="20261230200100 +0100" stop="20261230203000 +0100" channel="TV12.it">
-    <title lang="it">TG UDINE</title>
-  </programme>
-  <programme start="20261230201500 +0100" stop="20261230204000 +0100" channel="Telefriuli.it">
-    <title lang="it">Telegiornale FVG</title>
-  </programme>
-  <programme start="20261230203000 +0100" stop="20261230203500 +0100" channel="TV12.it">
-    <title lang="it">TV12 METEO</title>
-  </programme>
-  <programme start="20261230203000 +0100" stop="20261230210000 +0100" channel="RaiItalia.it">
-    <title lang="it">Un posto al sole</title>
-  </programme>
-  <programme start="20261230203400 +0100" stop="20261230205000 +0100" channel="TV12.it">
-    <title lang="it">TG PORDENONE</title>
-  </programme>
-  <programme start="20261230204000 +0100" stop="20261230210000 +0100" channel="Telefriuli.it">
-    <title lang="it">Gnovis</title>
-  </programme>
-  <programme start="20261230205000 +0100" stop="20261230211400 +0100" channel="TV12.it">
-    <title lang="it">TG REGIONALE</title>
-  </programme>
-  <programme start="20261230210000 +0100" stop="20261230213000 +0100" channel="IuniorTV.it">
-    <title lang="it">CARTONI ANIMATI - KABOOM</title>
-  </programme>
-  <programme start="20261230210000 +0100" stop="20261230220000 +0100" channel="RaiItalia.it">
-    <title lang="it">Affari Tuoi</title>
-  </programme>
-  <programme start="20261230210000 +0100" stop="20261230220000 +0100" channel="Telefriuli.it">
-    <title lang="it">Elettroshock</title>
-  </programme>
-  <programme start="20261230211400 +0100" stop="20261230231000 +0100" channel="TV12.it">
-    <title lang="it">I SEGRETI DI OSAGE COUNTY</title>
-    <desc lang="it">I segreti di Osage County (August: Osage County) – USA, 2013 – Genere: Drammatico – durata 130′ – Regia di John Wells Con Meryl Streep, Julia Roberts, Juliette Lewis, Julianne Nicholson, Ewan McGregor, Sam Shepard, Dermot Mulroney, Benedict Cumberbatch – Trama: Beverly Weston (Sam Shepard) e la moglie Violet (Meryl Streep) vivono nella loro casa di Osage County. Poeta con problemi di alcol lui e dipendente dai farmaci per un male alla bocca lei, i due all’apparenza sembrano una coppia tranquilla fino al momento in cui, dopo essere scomparso per qualche giorno, Beverly viene ritrovato morto suicida. Al funerale, oltre alla figlia Ivy (Julianne Nicholson) che vive in casa con i genitori, partecipano anche le figlie Barbara (Julia Roberts) e Karen (Juliette Lewis) così come il resto dei parenti. Nei giorni successivi una serie di conflitti riemergono all’interno della famiglia. Il conflitto tra Barbara e Violet, che non sono mai andate d’accordo, si fa sempre più serrato mentre il fidanz</desc>
-  </programme>
-  <programme start="20261230213000 +0100" stop="20261230220000 +0100" channel="IuniorTV.it">
-    <title lang="it">CARTONI ANIMATI - KABOOM</title>
-  </programme>
-  <programme start="20261230220000 +0100" stop="20261230223000 +0100" channel="IuniorTV.it">
-    <title lang="it">CARTONI ANIMATI - KABOOM</title>
-  </programme>
-  <programme start="20261230220000 +0100" stop="20261230223000 +0100" channel="Telefriuli.it">
-    <title lang="it">Telegiornale FVG</title>
-  </programme>
-  <programme start="20261230220000 +0100" stop="20261231001500 +0100" channel="RaiItalia.it">
-    <title lang="it">Intrattenimento: Stanotte a Torino</title>
-  </programme>
-  <programme start="20261230223000 +0100" stop="20261230230000 +0100" channel="IuniorTV.it">
-    <title lang="it">CARTONI ANIMATI - KABOOM</title>
-  </programme>
-  <programme start="20261230223000 +0100" stop="20261230233000 +0100" channel="Telefriuli.it">
-    <title lang="it">Basket – Fortitudo Bologna Vs UEBCividale</title>
-  </programme>
-  <programme start="20261230230000 +0100" stop="20261230234500 +0100" channel="IuniorTV.it">
-    <title lang="it">CARTOONS STORY</title>
-  </programme>
-  <programme start="20261230231000 +0100" stop="20261230233900 +0100" channel="TV12.it">
-    <title lang="it">TG UDINE</title>
-  </programme>
-  <programme start="20261230233900 +0100" stop="20261230234400 +0100" channel="TV12.it">
-    <title lang="it">TV12 METEO</title>
-  </programme>
-  <programme start="20261230234000 +0100" stop="20261230235600 +0100" channel="TV12.it">
-    <title lang="it">TG PORDENONE</title>
-  </programme>
-  <programme start="20261230234500 +0100" stop="20261231000000 +0100" channel="IuniorTV.it">
-    <title lang="it">I BON BON DI LETY</title>
-  </programme>
-  <programme start="20261230235600 +0100" stop="20261231000100 +0100" channel="TV12.it">
-    <title lang="it">TV12 METEO</title>
-  </programme>
-  <programme start="20261230235700 +0100" stop="20261231002000 +0100" channel="TV12.it">
-    <title lang="it">TG REGIONALE</title>
-  </programme>
-  <programme start="20261231000000 +0100" stop="20261231003000 +0100" channel="IuniorTV.it">
-    <title lang="it">TELEFILM STORY</title>
-  </programme>
-  <programme start="20261231001300 +0100" stop="20261231003900 +0100" channel="Telefriuli.it">
-    <title lang="it">TELEGIORNALE FVG</title>
-  </programme>
   <programme start="20261231001500 +0100" stop="20261231014500 +0100" channel="RaiItalia.it">
     <title lang="it">Documentario 1TV: Nino Benvenuti La leggenda Italiana</title>
-  </programme>
-  <programme start="20261231002000 +0100" stop="20261231004900 +0100" channel="TV12.it">
-    <title lang="it">A TUTTO CAMPO FVG</title>
-    <desc lang="it">A TUTTO CAMPO FVG Speciale campionato calcio dilettanti</desc>
-  </programme>
-  <programme start="20261231003000 +0100" stop="20261231010000 +0100" channel="IuniorTV.it">
-    <title lang="it">TELEFILM STORY</title>
-  </programme>
-  <programme start="20261231003900 +0100" stop="20261231004400 +0100" channel="Telefriuli.it">
-    <title lang="it">SPORT FVG</title>
-  </programme>
-  <programme start="20261231004400 +0100" stop="20261231004900 +0100" channel="Telefriuli.it">
-    <title lang="it">METEO SERA</title>
-  </programme>
-  <programme start="20261231004900 +0100" stop="20261231011400 +0100" channel="Telefriuli.it">
-    <title lang="it">SCREENSHOT</title>
-  </programme>
-  <programme start="20261231004900 +0100" stop="20261231023400 +0100" channel="TV12.it">
-    <title lang="it">TG FRIULI IN DIRETTA – R</title>
-    <desc lang="it">Le notizie in diretta, tutto ciò che accade, quando succede</desc>
-  </programme>
-  <programme start="20261231010000 +0100" stop="20261231020000 +0100" channel="IuniorTV.it">
-    <title lang="it">LA NOTTE DI IUNIOR TV</title>
-  </programme>
-  <programme start="20261231011400 +0100" stop="20261231022200 +0100" channel="Telefriuli.it">
-    <title lang="it">ELETTROSHOCK</title>
   </programme>
   <programme start="20261231014500 +0100" stop="20261231070000 +0100" channel="RaiItalia.it">
     <title lang="it">TG Rai News</title>
   </programme>
-  <programme start="20261231022200 +0100" stop="20261231024900 +0100" channel="Telefriuli.it">
-    <title lang="it">TELEGIORNALE FVG</title>
-  </programme>
-  <programme start="20261231023400 +0100" stop="20261231030300 +0100" channel="TV12.it">
+  <programme start="20261231050000 +0100" stop="20261231052900 +0100" channel="TV12.it">
     <title lang="it">TG UDINE</title>
   </programme>
-  <programme start="20261231024900 +0100" stop="20261231031800 +0100" channel="Telefriuli.it">
-    <title lang="it">SPORTELLO PENSIONATI</title>
-  </programme>
-  <programme start="20261231030300 +0100" stop="20261231030800 +0100" channel="TV12.it">
+  <programme start="20261231052900 +0100" stop="20261231053400 +0100" channel="TV12.it">
     <title lang="it">TV12 METEO</title>
   </programme>
-  <programme start="20261231030400 +0100" stop="20261231032200 +0100" channel="TV12.it">
+  <programme start="20261231053000 +0100" stop="20261231055300 +0100" channel="TV12.it">
+    <title lang="it">TG REGIONALE</title>
+  </programme>
+  <programme start="20261231055300 +0100" stop="20261231055800 +0100" channel="TV12.it">
+    <title lang="it">TV12 METEO</title>
+  </programme>
+  <programme start="20261231055400 +0100" stop="20261231060000 +0100" channel="TV12.it">
+    <title lang="it">CASA PAPPAGALLO</title>
+    <desc lang="it">Benvenuti a casa mia! Tutte le ricette che mi hanno colpito e che ho scelto di condividere con voi. – Luca Pappagallo</desc>
+  </programme>
+  <programme start="20261231060000 +0100" stop="20261231062800 +0100" channel="TV12.it">
+    <title lang="it">A TUTTO CAMPO FVG</title>
+    <desc lang="it">A TUTTO CAMPO FVG Speciale campionato calcio dilettanti</desc>
+  </programme>
+  <programme start="20261231062800 +0100" stop="20261231064300 +0100" channel="TV12.it">
+    <title lang="it">ANZIANI IN MOVIMENTO</title>
+  </programme>
+  <programme start="20261231064300 +0100" stop="20261231065900 +0100" channel="TV12.it">
     <title lang="it">TG PORDENONE</title>
   </programme>
-  <programme start="20261231031800 +0100" stop="20261231034300 +0100" channel="Telefriuli.it">
-    <title lang="it">SCREENSHOT</title>
-  </programme>
-  <programme start="20261231032200 +0100" stop="20261231042200 +0100" channel="TV12.it">
-    <title lang="it">SVEGLIA FRIULI – r</title>
-    <desc lang="it">Sveglia Friuli! La rassegna stampa con ospiti, collegamenti e telefonate del pubblico. R</desc>
-  </programme>
-  <programme start="20261231034300 +0100" stop="20261231041000 +0100" channel="Telefriuli.it">
-    <title lang="it">TELEGIORNALE FVG</title>
-  </programme>
-  <programme start="20261231041000 +0100" stop="20261231044000 +0100" channel="Telefriuli.it">
-    <title lang="it">SPORTELLO PENSIONATI</title>
-  </programme>
-  <programme start="20261231044000 +0100" stop="20261231045100 +0100" channel="Telefriuli.it">
-    <title lang="it">L'ALPINO</title>
-  </programme>
-  <programme start="20261231045100 +0100" stop="20261231051800 +0100" channel="Telefriuli.it">
-    <title lang="it">TELEGIORNALE FVG</title>
-  </programme>
-  <programme start="20261231051800 +0100" stop="20261231054300 +0100" channel="Telefriuli.it">
-    <title lang="it">SCREENSHOT</title>
-  </programme>
-  <programme start="20261231054300 +0100" stop="20261231055700 +0100" channel="Telefriuli.it">
-    <title lang="it">RUGBY MAGAZINE</title>
-  </programme>
-  <programme start="20261231055700 +0100" stop="20261231062300 +0100" channel="Telefriuli.it">
-    <title lang="it">TELEGIORNALE FVG</title>
-  </programme>
-  <programme start="20261231062300 +0100" stop="20261231062800 +0100" channel="Telefriuli.it">
-    <title lang="it">INNO DEL FRIULI</title>
-  </programme>
-  <programme start="20261231062500 +0100" stop="20261231063000 +0100" channel="Telefriuli.it">
-    <title lang="it">UN PINSÎR PAR VUÊ</title>
-  </programme>
-  <programme start="20261231063000 +0100" stop="20261231073400 +0100" channel="Telefriuli.it">
-    <title lang="it">NEWS CAPPUCCINO E BRIOCHE</title>
+  <programme start="20261231065900 +0100" stop="20261231070400 +0100" channel="TV12.it">
+    <title lang="it">TV12 METEO</title>
   </programme>
   <programme start="20261231070000 +0100" stop="20261231071500 +0100" channel="RaiItalia.it">
     <title lang="it">TG1</title>
+  </programme>
+  <programme start="20261231070000 +0100" stop="20261231073000 +0100" channel="TV12.it">
+    <title lang="it">TG UDINE</title>
   </programme>
   <programme start="20261231070000 +0100" stop="20261231080000 +0100" channel="IuniorTV.it">
     <title lang="it">CARTOONS STORY</title>
@@ -550,13 +71,11 @@
   <programme start="20261231071500 +0100" stop="20261231080000 +0100" channel="RaiItalia.it">
     <title lang="it">1Mattina News</title>
   </programme>
-  <programme start="20261231073400 +0100" stop="20261231074100 +0100" channel="Telefriuli.it">
-    <title lang="it">OROSCOPO</title>
+  <programme start="20261231073000 +0100" stop="20261231080700 +0100" channel="TV12.it">
+    <title lang="it">SANTA MESSA DA MOTTA DI LIVENZA</title>
+    <desc lang="it">SANTA MESSA IN DIRETTA DAL SANTUARIO DELLA MADONNA DEI MIRACOLI DI MOTTA DI LIVENZA</desc>
   </programme>
-  <programme start="20261231074100 +0100" stop="20261231075000 +0100" channel="Telefriuli.it">
-    <title lang="it">METEO MATTINA</title>
-  </programme>
-  <programme start="20261231075000 +0100" stop="20261231081900 +0100" channel="Telefriuli.it">
+  <programme start="20261231075200 +0100" stop="20261231082200 +0100" channel="Telefriuli.it">
     <title lang="it">SCREENSHOT</title>
   </programme>
   <programme start="20261231080000 +0100" stop="20261231083000 +0100" channel="IuniorTV.it">
@@ -565,20 +84,27 @@
   <programme start="20261231080000 +0100" stop="20261231083000 +0100" channel="RaiItalia.it">
     <title lang="it">TG1</title>
   </programme>
-  <programme start="20261231081900 +0100" stop="20261231082400 +0100" channel="Telefriuli.it">
+  <programme start="20261231080700 +0100" stop="20261231081500 +0100" channel="TV12.it">
+    <title lang="it">TV12 METEO</title>
+  </programme>
+  <programme start="20261231081500 +0100" stop="20261231100000 +0100" channel="TV12.it">
+    <title lang="it">SVEGLIA FRIULI</title>
+    <desc lang="it">Sveglia Friuli! La rassegna stampa con ospiti, collegamenti e telefonate del pubblico. Per intervenire in diretta telefonare allo 0432/1637951</desc>
+  </programme>
+  <programme start="20261231082200 +0100" stop="20261231082700 +0100" channel="Telefriuli.it">
     <title lang="it">UN PINSÎR PAR VUÊ</title>
   </programme>
-  <programme start="20261231082100 +0100" stop="20261231082900 +0100" channel="Telefriuli.it">
+  <programme start="20261231082400 +0100" stop="20261231083100 +0100" channel="Telefriuli.it">
     <title lang="it">ITALPRESS PETNEWS</title>
-  </programme>
-  <programme start="20261231082900 +0100" stop="20261231093200 +0100" channel="Telefriuli.it">
-    <title lang="it">NEWS CAPPUCCINO E BRIOCHE</title>
   </programme>
   <programme start="20261231083000 +0100" stop="20261231085500 +0100" channel="IuniorTV.it">
     <title lang="it">SIGLE E CANZONI TV</title>
   </programme>
   <programme start="20261231083000 +0100" stop="20261231094500 +0100" channel="RaiItalia.it">
     <title lang="it">UnoMattina</title>
+  </programme>
+  <programme start="20261231083100 +0100" stop="20261231093700 +0100" channel="Telefriuli.it">
+    <title lang="it">NEWS CAPPUCCINO E BRIOCHE</title>
   </programme>
   <programme start="20261231085500 +0100" stop="20261231090000 +0100" channel="IuniorTV.it">
     <title lang="it">OROSCOPO</title>
@@ -589,44 +115,68 @@
   <programme start="20261231093000 +0100" stop="20261231100000 +0100" channel="IuniorTV.it">
     <title lang="it">CARTONI ANIMATI - KABOOM</title>
   </programme>
-  <programme start="20261231093200 +0100" stop="20261231093900 +0100" channel="Telefriuli.it">
+  <programme start="20261231093700 +0100" stop="20261231094400 +0100" channel="Telefriuli.it">
     <title lang="it">OROSCOPO</title>
   </programme>
-  <programme start="20261231093900 +0100" stop="20261231094700 +0100" channel="Telefriuli.it">
+  <programme start="20261231094400 +0100" stop="20261231095200 +0100" channel="Telefriuli.it">
     <title lang="it">METEO MATTINA</title>
   </programme>
   <programme start="20261231094500 +0100" stop="20261231114500 +0100" channel="RaiItalia.it">
     <title lang="it">Storie Italiane</title>
   </programme>
-  <programme start="20261231094700 +0100" stop="20261231102600 +0100" channel="Telefriuli.it">
+  <programme start="20261231095200 +0100" stop="20261231103100 +0100" channel="Telefriuli.it">
     <title lang="it">SPORTELLO PENSIONATI</title>
+  </programme>
+  <programme start="20261231100000 +0100" stop="20261231100500 +0100" channel="TV12.it">
+    <title lang="it">TV12 METEO</title>
   </programme>
   <programme start="20261231100000 +0100" stop="20261231103000 +0100" channel="IuniorTV.it">
     <title lang="it">CARTONI ANIMATI - KABOOM</title>
   </programme>
-  <programme start="20261231102600 +0100" stop="20261231104100 +0100" channel="Telefriuli.it">
-    <title lang="it">L'ALPINO</title>
+  <programme start="20261231100100 +0100" stop="20261231101600 +0100" channel="TV12.it">
+    <title lang="it">ANZIANI IN MOVIMENTO</title>
+  </programme>
+  <programme start="20261231101600 +0100" stop="20261231104800 +0100" channel="TV12.it">
+    <title lang="it">A TUTTO CAMPO FVG</title>
+    <desc lang="it">A TUTTO CAMPO FVG Speciale campionato calcio dilettanti</desc>
   </programme>
   <programme start="20261231103000 +0100" stop="20261231110000 +0100" channel="IuniorTV.it">
     <title lang="it">CARTONI ANIMATI - KABOOM</title>
   </programme>
-  <programme start="20261231104100 +0100" stop="20261231111100 +0100" channel="Telefriuli.it">
+  <programme start="20261231103100 +0100" stop="20261231104600 +0100" channel="Telefriuli.it">
+    <title lang="it">L'ALPINO</title>
+  </programme>
+  <programme start="20261231104600 +0100" stop="20261231111600 +0100" channel="Telefriuli.it">
     <title lang="it">SCREENSHOT</title>
+  </programme>
+  <programme start="20261231104800 +0100" stop="20261231110100 +0100" channel="TV12.it">
+    <title lang="it">UDINESE STORY</title>
   </programme>
   <programme start="20261231110000 +0100" stop="20261231112000 +0100" channel="IuniorTV.it">
     <title lang="it">TELEFILM STORY</title>
   </programme>
-  <programme start="20261231111100 +0100" stop="20261231112700 +0100" channel="Telefriuli.it">
+  <programme start="20261231110100 +0100" stop="20261231113200 +0100" channel="TV12.it">
+    <title lang="it">I GRANDI DEL CALCIO</title>
+    <desc lang="it">Storia dei grandi del calcio</desc>
+  </programme>
+  <programme start="20261231111600 +0100" stop="20261231113200 +0100" channel="Telefriuli.it">
     <title lang="it">RUGBY MAGAZINE</title>
   </programme>
   <programme start="20261231112000 +0100" stop="20261231113000 +0100" channel="IuniorTV.it">
     <title lang="it">IERI E OGGI</title>
   </programme>
-  <programme start="20261231112700 +0100" stop="20261231115700 +0100" channel="Telefriuli.it">
-    <title lang="it">SCREENSHOT</title>
-  </programme>
   <programme start="20261231113000 +0100" stop="20261231115000 +0100" channel="IuniorTV.it">
     <title lang="it">DOCUMENTARIO</title>
+  </programme>
+  <programme start="20261231113200 +0100" stop="20261231114300 +0100" channel="TV12.it">
+    <title lang="it">CASA PAPPAGALLO</title>
+    <desc lang="it">Benvenuti a casa mia! Tutte le ricette che mi hanno colpito e che ho scelto di condividere con voi. – Luca Pappagallo</desc>
+  </programme>
+  <programme start="20261231113200 +0100" stop="20261231120300 +0100" channel="Telefriuli.it">
+    <title lang="it">SCREENSHOT</title>
+  </programme>
+  <programme start="20261231114300 +0100" stop="20261231120000 +0100" channel="TV12.it">
+    <title lang="it">ANZIANI IN MOVIMENTO</title>
   </programme>
   <programme start="20261231114500 +0100" stop="20261231121500 +0100" channel="RaiItalia.it">
     <title lang="it">Documentario</title>
@@ -634,11 +184,15 @@
   <programme start="20261231115000 +0100" stop="20261231120000 +0100" channel="IuniorTV.it">
     <title lang="it">AROUND THE MUSIC con NEARCO - INFORMAZIONE</title>
   </programme>
-  <programme start="20261231115700 +0100" stop="20261231122900 +0100" channel="Telefriuli.it">
-    <title lang="it">MESSEDE CHE SI TACHE</title>
-  </programme>
   <programme start="20261231120000 +0100" stop="20261231123000 +0100" channel="IuniorTV.it">
     <title lang="it">SUPER RICHIESTE</title>
+  </programme>
+  <programme start="20261231120000 +0100" stop="20261231124400 +0100" channel="TV12.it">
+    <title lang="it">TG FRIULI IN DIRETTA</title>
+    <desc lang="it">Le notizie in diretta, tutto ciò che accade, quando succede</desc>
+  </programme>
+  <programme start="20261231120300 +0100" stop="20261231122900 +0100" channel="Telefriuli.it">
+    <title lang="it">MESSEDE CHE SI TACHE</title>
   </programme>
   <programme start="20261231121500 +0100" stop="20261231130000 +0100" channel="RaiItalia.it">
     <title lang="it">Il Club - Canzoni sottopelle - Fabi ed Ensi</title>
@@ -652,8 +206,15 @@
   <programme start="20261231124000 +0100" stop="20261231130000 +0100" channel="IuniorTV.it">
     <title lang="it">QUELLI ERAN GIORNI</title>
   </programme>
+  <programme start="20261231124400 +0100" stop="20261231124900 +0100" channel="TV12.it">
+    <title lang="it">TV12 METEO</title>
+  </programme>
   <programme start="20261231124600 +0100" stop="20261231131400 +0100" channel="Telefriuli.it">
     <title lang="it">A VOI LA LINEA</title>
+  </programme>
+  <programme start="20261231124800 +0100" stop="20261231134500 +0100" channel="TV12.it">
+    <title lang="it">TG FRIULI IN DIRETTA</title>
+    <desc lang="it">Le notizie in diretta, tutto ciò che accade, quando succede</desc>
   </programme>
   <programme start="20261231130000 +0100" stop="20261231133000 +0100" channel="IuniorTV.it">
     <title lang="it">CARTONI ANIMATI - KABOOM</title>
@@ -676,6 +237,9 @@
   <programme start="20261231134500 +0100" stop="20261231140000 +0100" channel="RaiItalia.it">
     <title lang="it">Rubriche TG2</title>
   </programme>
+  <programme start="20261231134500 +0100" stop="20261231143600 +0100" channel="TV12.it">
+    <title lang="it">TAG IN COMUNE</title>
+  </programme>
   <programme start="20261231134600 +0100" stop="20261231141600 +0100" channel="Telefriuli.it">
     <title lang="it">A VOI LA LINEA</title>
   </programme>
@@ -693,6 +257,10 @@
   </programme>
   <programme start="20261231143200 +0100" stop="20261231155500 +0100" channel="Telefriuli.it">
     <title lang="it">ELETTROSHOCK</title>
+  </programme>
+  <programme start="20261231143600 +0100" stop="20261231161700 +0100" channel="TV12.it">
+    <title lang="it">TG FRIULI IN DIRETTA – R</title>
+    <desc lang="it">Le notizie in diretta, tutto ciò che accade, quando succede</desc>
   </programme>
   <programme start="20261231150000 +0100" stop="20261231160000 +0100" channel="IuniorTV.it">
     <title lang="it">CARTOONS STORY</title>
@@ -717,6 +285,10 @@
   </programme>
   <programme start="20261231161700 +0100" stop="20261231162400 +0100" channel="Telefriuli.it">
     <title lang="it">Spiçut il riçut - Un an fortunât</title>
+  </programme>
+  <programme start="20261231161700 +0100" stop="20261231175100 +0100" channel="TV12.it">
+    <title lang="it">GET HAPPY</title>
+    <desc lang="it">Get Happy!- USA, 2015 – Genere: Commedia – durata 97′ – Regia di Manoj Annadurai – Con Chris Riggi, Adam LaVorgna, Rebecca Blumhagen, Jordan Lane Price, Lauren Sweetser, Robert Sean Miller, Samantha Eggers, Moore Theobald – Trama: Charlie Kane trova la felicità quando inizia a uscire con Holly, una ragazza ottimista che gli insegna a guardare il lato positivo delle cose. Nel momento in cui la relazione finisce, Charlie cade in una profonda disperazione. Stufo della sua misera esistenza, decide di seguire gli insegnamenti di Holly e di fare tutto il possibile per essere felice, agguantare il successo e realizzarsi. Ciò però non viene visto di buon occhio dal caro e cinico amico Bobby, che farà di tutto per cancellargli il sorriso dalla faccia.</desc>
   </programme>
   <programme start="20261231162400 +0100" stop="20261231162900 +0100" channel="Telefriuli.it">
     <title lang="it">INTERVALLO_2MIN16_SENTIERI_01</title>
@@ -757,11 +329,21 @@
   <programme start="20261231174900 +0100" stop="20261231175900 +0100" channel="Telefriuli.it">
     <title lang="it">Horaci L'Inuit - I fidelins de discordie</title>
   </programme>
+  <programme start="20261231175100 +0100" stop="20261231181000 +0100" channel="TV12.it">
+    <title lang="it">ANZIANI IN MOVIMENTO</title>
+  </programme>
   <programme start="20261231175900 +0100" stop="20261231180900 +0100" channel="Telefriuli.it">
     <title lang="it">VAGHE FRONTIERE</title>
   </programme>
   <programme start="20261231180900 +0100" stop="20261231182700 +0100" channel="Telefriuli.it">
     <title lang="it">START</title>
+  </programme>
+  <programme start="20261231181000 +0100" stop="20261231182500 +0100" channel="TV12.it">
+    <title lang="it">TG PORDENONE</title>
+    <desc lang="it">TG PORDENONE</desc>
+  </programme>
+  <programme start="20261231182500 +0100" stop="20261231183000 +0100" channel="TV12.it">
+    <title lang="it">TV12 METEO</title>
   </programme>
   <programme start="20261231182500 +0100" stop="20261231183500 +0100" channel="IuniorTV.it">
     <title lang="it">I BON BON DI LETY</title>
@@ -769,11 +351,20 @@
   <programme start="20261231182700 +0100" stop="20261231185900 +0100" channel="Telefriuli.it">
     <title lang="it">SCREENSHOT</title>
   </programme>
+  <programme start="20261231183000 +0100" stop="20261231185300 +0100" channel="TV12.it">
+    <title lang="it">TG REGIONALE</title>
+  </programme>
   <programme start="20261231183500 +0100" stop="20261231190000 +0100" channel="IuniorTV.it">
     <title lang="it">TELEFILM STORY</title>
   </programme>
   <programme start="20261231184500 +0100" stop="20261231200000 +0100" channel="RaiItalia.it">
     <title lang="it">L'Eredità</title>
+  </programme>
+  <programme start="20261231185300 +0100" stop="20261231185900 +0100" channel="TV12.it">
+    <title lang="it">TV12 METEO</title>
+  </programme>
+  <programme start="20261231185900 +0100" stop="20261231192800 +0100" channel="TV12.it">
+    <title lang="it">TG UDINE</title>
   </programme>
   <programme start="20261231185900 +0100" stop="20261231192900 +0100" channel="Telefriuli.it">
     <title lang="it">TELEGIORNALE FVG</title>
@@ -781,17 +372,27 @@
   <programme start="20261231190000 +0100" stop="20261231193000 +0100" channel="IuniorTV.it">
     <title lang="it">TELEFILM STORY</title>
   </programme>
+  <programme start="20261231192800 +0100" stop="20261231193300 +0100" channel="TV12.it">
+    <title lang="it">TV12 METEO</title>
+  </programme>
   <programme start="20261231192900 +0100" stop="20261231193400 +0100" channel="Telefriuli.it">
     <title lang="it">SPORT FVG</title>
   </programme>
   <programme start="20261231193000 +0100" stop="20261231200000 +0100" channel="IuniorTV.it">
     <title lang="it">SUPER RICHIESTE</title>
   </programme>
+  <programme start="20261231193200 +0100" stop="20261231200000 +0100" channel="TV12.it">
+    <title lang="it">A TUTTO CAMPO FVG</title>
+    <desc lang="it">A TUTTO CAMPO FVG Speciale campionato calcio dilettanti</desc>
+  </programme>
   <programme start="20261231193400 +0100" stop="20261231194200 +0100" channel="Telefriuli.it">
     <title lang="it">METEO</title>
   </programme>
   <programme start="20261231194200 +0100" stop="20261231201400 +0100" channel="Telefriuli.it">
     <title lang="it">SCREENSHOT</title>
+  </programme>
+  <programme start="20261231200000 +0100" stop="20261231202900 +0100" channel="TV12.it">
+    <title lang="it">TG UDINE</title>
   </programme>
   <programme start="20261231200000 +0100" stop="20261231203000 +0100" channel="RaiItalia.it">
     <title lang="it">TG1</title>
@@ -802,17 +403,36 @@
   <programme start="20261231201400 +0100" stop="20261231204300 +0100" channel="Telefriuli.it">
     <title lang="it">TELEGIORNALE FVG</title>
   </programme>
+  <programme start="20261231202900 +0100" stop="20261231203400 +0100" channel="TV12.it">
+    <title lang="it">TV12 METEO</title>
+  </programme>
   <programme start="20261231203000 +0100" stop="20261231210000 +0100" channel="RaiItalia.it">
     <title lang="it">Dal Palazzo del Quirinale Messaggio di fine anno</title>
   </programme>
+  <programme start="20261231203300 +0100" stop="20261231205000 +0100" channel="TV12.it">
+    <title lang="it">TG PORDENONE</title>
+  </programme>
   <programme start="20261231204300 +0100" stop="20261231212300 +0100" channel="Telefriuli.it">
     <title lang="it">FOCUS MENTALISTA</title>
+  </programme>
+  <programme start="20261231205000 +0100" stop="20261231210700 +0100" channel="TV12.it">
+    <title lang="it">TG REGIONALE</title>
   </programme>
   <programme start="20261231210000 +0100" stop="20261231213000 +0100" channel="IuniorTV.it">
     <title lang="it">CARTONI ANIMATI - KABOOM</title>
   </programme>
   <programme start="20261231210000 +0100" stop="20270101020000 +0100" channel="RaiItalia.it">
     <title lang="it">Intrattenimento: L'Anno che verrà</title>
+  </programme>
+  <programme start="20261231210700 +0100" stop="20261231211200 +0100" channel="TV12.it">
+    <title lang="it">TV12 METEO</title>
+  </programme>
+  <programme start="20261231211000 +0100" stop="20261231212000 +0100" channel="TV12.it">
+    <title lang="it">DISCORSO DI FINE ANNO DEL PRESIDENTE DELLA REGIONE MASSIMILIANO FEDRIGA</title>
+  </programme>
+  <programme start="20261231212000 +0100" stop="20261231230000 +0100" channel="TV12.it">
+    <title lang="it">DUE CUORI E UNA CUCINA</title>
+    <desc lang="it">Due cuori e una cucina (Rare Birds) – Canada, 2001 – Genere: Commedia – durata 99′ – Regia di Sturla Gunnarsson Con William Hurt, Andy Jones, Molly Parker, Vicky Hynes, Greg Malone Trama: È un brutto momento per Dave: sta per chiudere il suo ristorante “The Auk”, che ha conosciuto momenti migliori, ed è pure in procinto di divorziare. Ma il suo vicino di casa, Alphonse, pensa di sapere come salvare il locale dell’amico: diffonde la voce che nei dintorni è stato avvistato un uccello di una specie che si riteneva estinta: in men che non si dica, arrivano ornitologi da tutto il mondo e “The Auk” torna a essere molto frequentato. In più Alphonse ha una sorella molto carina, Alice, che non lascia per nulla indifferente Dave…</desc>
   </programme>
   <programme start="20261231212300 +0100" stop="20261231221300 +0100" channel="Telefriuli.it">
     <title lang="it">FOCUS - CALENDARIO CC</title>
@@ -829,14 +449,32 @@
   <programme start="20261231223000 +0100" stop="20261231230000 +0100" channel="IuniorTV.it">
     <title lang="it">CARTONI ANIMATI - KABOOM</title>
   </programme>
+  <programme start="20261231230000 +0100" stop="20261231232900 +0100" channel="TV12.it">
+    <title lang="it">TG UDINE</title>
+  </programme>
   <programme start="20261231230000 +0100" stop="20261231234500 +0100" channel="IuniorTV.it">
     <title lang="it">CARTOONS STORY</title>
+  </programme>
+  <programme start="20261231232900 +0100" stop="20261231233400 +0100" channel="TV12.it">
+    <title lang="it">TV12 METEO</title>
+  </programme>
+  <programme start="20261231233000 +0100" stop="20261231234500 +0100" channel="TV12.it">
+    <title lang="it">TG PORDENONE</title>
+  </programme>
+  <programme start="20261231234500 +0100" stop="20261231235000 +0100" channel="TV12.it">
+    <title lang="it">TV12 METEO</title>
   </programme>
   <programme start="20261231234500 +0100" stop="20270101000000 +0100" channel="IuniorTV.it">
     <title lang="it">I BON BON DI LETY</title>
   </programme>
+  <programme start="20261231234600 +0100" stop="20270101000900 +0100" channel="TV12.it">
+    <title lang="it">TG REGIONALE</title>
+  </programme>
   <programme start="20270101000000 +0100" stop="20270101003000 +0100" channel="IuniorTV.it">
     <title lang="it">TELEFILM STORY</title>
+  </programme>
+  <programme start="20270101000900 +0100" stop="20270101015500 +0100" channel="TV12.it">
+    <title lang="it">CONCERTO CORO NATISSA – “TREDICI LUSTI”</title>
   </programme>
   <programme start="20270101001000 +0100" stop="20270101003600 +0100" channel="Telefriuli.it">
     <title lang="it">TELEGIORNALE FVG</title>
@@ -862,17 +500,38 @@
   <programme start="20270101013700 +0100" stop="20270101020300 +0100" channel="Telefriuli.it">
     <title lang="it">A VOI LA LINEA</title>
   </programme>
+  <programme start="20270101015500 +0100" stop="20270101022000 +0100" channel="TV12.it">
+    <title lang="it">A TUTTO CAMPO FVG</title>
+    <desc lang="it">A TUTTO CAMPO FVG Speciale campionato calcio dilettanti</desc>
+  </programme>
   <programme start="20270101020000 +0100" stop="20270101070000 +0100" channel="RaiItalia.it">
     <title lang="it">TG Rai News</title>
   </programme>
   <programme start="20270101020300 +0100" stop="20270101022700 +0100" channel="Telefriuli.it">
     <title lang="it">SCREENSHOT</title>
   </programme>
+  <programme start="20270101022000 +0100" stop="20270101024900 +0100" channel="TV12.it">
+    <title lang="it">TG UDINE</title>
+  </programme>
   <programme start="20270101022700 +0100" stop="20270101025300 +0100" channel="Telefriuli.it">
     <title lang="it">TELEGIORNALE FVG</title>
   </programme>
+  <programme start="20270101024900 +0100" stop="20270101025400 +0100" channel="TV12.it">
+    <title lang="it">TV12 METEO</title>
+  </programme>
+  <programme start="20270101025000 +0100" stop="20270101030500 +0100" channel="TV12.it">
+    <title lang="it">TG PORDENONE</title>
+  </programme>
   <programme start="20270101025300 +0100" stop="20270101031900 +0100" channel="Telefriuli.it">
     <title lang="it">A VOI LA LINEA</title>
+  </programme>
+  <programme start="20270101030500 +0100" stop="20270101031500 +0100" channel="TV12.it">
+    <title lang="it">CASA PAPPAGALLO</title>
+    <desc lang="it">Benvenuti a casa mia! Tutte le ricette che mi hanno colpito e che ho scelto di condividere con voi. – Luca Pappagallo</desc>
+  </programme>
+  <programme start="20270101031500 +0100" stop="20270101041500 +0100" channel="TV12.it">
+    <title lang="it">TG FRIULI IN DIRETTA – R</title>
+    <desc lang="it">Le notizie in diretta, tutto ciò che accade, quando succede</desc>
   </programme>
   <programme start="20270101031900 +0100" stop="20270101034300 +0100" channel="Telefriuli.it">
     <title lang="it">SCREENSHOT</title>
@@ -2033,7 +1692,277 @@
   <programme start="20270106003000 +0100" stop="20270106010000 +0100" channel="IuniorTV.it">
     <title lang="it">TELEFILM STORY</title>
   </programme>
+  <programme start="20270106003000 +0100" stop="20270106020000 +0100" channel="RaiItalia.it">
+    <title lang="it">Film: La Befana vien di notte</title>
+  </programme>
   <programme start="20270106010000 +0100" stop="20270106020000 +0100" channel="IuniorTV.it">
+    <title lang="it">LA NOTTE DI IUNIOR TV</title>
+  </programme>
+  <programme start="20270106020000 +0100" stop="20270106063000 +0100" channel="RaiItalia.it">
+    <title lang="it">TG Rai News</title>
+  </programme>
+  <programme start="20270106062000 +0100" stop="20270106063000 +0100" channel="Telefriuli.it">
+    <title lang="it">Un pinsir par vuè</title>
+  </programme>
+  <programme start="20270106063000 +0100" stop="20270106070000 +0100" channel="RaiItalia.it">
+    <title lang="it">Il meglio di Geo</title>
+  </programme>
+  <programme start="20270106063000 +0100" stop="20270106073000 +0100" channel="Telefriuli.it">
+    <title lang="it">News, cappuccino e brioche –diretta</title>
+  </programme>
+  <programme start="20270106070000 +0100" stop="20270106071500 +0100" channel="RaiItalia.it">
+    <title lang="it">TG1</title>
+  </programme>
+  <programme start="20270106070000 +0100" stop="20270106080000 +0100" channel="IuniorTV.it">
+    <title lang="it">CARTOONS STORY</title>
+  </programme>
+  <programme start="20270106071500 +0100" stop="20270106080000 +0100" channel="RaiItalia.it">
+    <title lang="it">1Mattina News</title>
+  </programme>
+  <programme start="20270106073000 +0100" stop="20270106082000 +0100" channel="Telefriuli.it">
+    <title lang="it">Meteo</title>
+  </programme>
+  <programme start="20270106080000 +0100" stop="20270106083000 +0100" channel="IuniorTV.it">
+    <title lang="it">80 NOSTALGIA - Sigle TV</title>
+  </programme>
+  <programme start="20270106080000 +0100" stop="20270106083000 +0100" channel="RaiItalia.it">
+    <title lang="it">TG1</title>
+  </programme>
+  <programme start="20270106082000 +0100" stop="20270106083000 +0100" channel="Telefriuli.it">
+    <title lang="it">Un pinsir par vuè</title>
+  </programme>
+  <programme start="20270106083000 +0100" stop="20270106085500 +0100" channel="IuniorTV.it">
+    <title lang="it">SIGLE E CANZONI TV</title>
+  </programme>
+  <programme start="20270106083000 +0100" stop="20270106091500 +0100" channel="RaiItalia.it">
+    <title lang="it">Paesi che vai 2020/21 26ª puntata</title>
+  </programme>
+  <programme start="20270106083000 +0100" stop="20270106093000 +0100" channel="Telefriuli.it">
+    <title lang="it">News, cappuccino e brioche</title>
+  </programme>
+  <programme start="20270106085500 +0100" stop="20270106090000 +0100" channel="IuniorTV.it">
+    <title lang="it">OROSCOPO</title>
+  </programme>
+  <programme start="20270106090000 +0100" stop="20270106093000 +0100" channel="IuniorTV.it">
+    <title lang="it">CARTONI ANIMATI - KABOOM</title>
+  </programme>
+  <programme start="20270106091500 +0100" stop="20270106093000 +0100" channel="RaiItalia.it">
+    <title lang="it">Documentario</title>
+  </programme>
+  <programme start="20270106093000 +0100" stop="20270106094500 +0100" channel="RaiItalia.it">
+    <title lang="it">Aspettando Cristianità</title>
+  </programme>
+  <programme start="20270106093000 +0100" stop="20270106094500 +0100" channel="Telefriuli.it">
+    <title lang="it">Meteo</title>
+  </programme>
+  <programme start="20270106093000 +0100" stop="20270106100000 +0100" channel="IuniorTV.it">
+    <title lang="it">CARTONI ANIMATI - KABOOM</title>
+  </programme>
+  <programme start="20270106094500 +0100" stop="20270106110000 +0100" channel="Telefriuli.it">
+    <title lang="it">Goal FVG</title>
+  </programme>
+  <programme start="20270106094500 +0100" stop="20270106123000 +0100" channel="RaiItalia.it">
+    <title lang="it">Cristianità</title>
+  </programme>
+  <programme start="20270106100000 +0100" stop="20270106103000 +0100" channel="IuniorTV.it">
+    <title lang="it">CARTONI ANIMATI - KABOOM</title>
+  </programme>
+  <programme start="20270106103000 +0100" stop="20270106110000 +0100" channel="IuniorTV.it">
+    <title lang="it">CARTONI ANIMATI - KABOOM</title>
+  </programme>
+  <programme start="20270106110000 +0100" stop="20270106112000 +0100" channel="IuniorTV.it">
+    <title lang="it">TELEFILM STORY</title>
+  </programme>
+  <programme start="20270106110000 +0100" stop="20270106120000 +0100" channel="Telefriuli.it">
+    <title lang="it">Focus – conf. Stampa fine anno Pres. Fedriga –diretta</title>
+  </programme>
+  <programme start="20270106112000 +0100" stop="20270106113000 +0100" channel="IuniorTV.it">
+    <title lang="it">IERI E OGGI</title>
+  </programme>
+  <programme start="20270106113000 +0100" stop="20270106115000 +0100" channel="IuniorTV.it">
+    <title lang="it">DOCUMENTARIO</title>
+  </programme>
+  <programme start="20270106115000 +0100" stop="20270106120000 +0100" channel="IuniorTV.it">
+    <title lang="it">AROUND THE MUSIC con NEARCO - INFORMAZIONE</title>
+  </programme>
+  <programme start="20270106120000 +0100" stop="20270106123000 +0100" channel="IuniorTV.it">
+    <title lang="it">SUPER RICHIESTE</title>
+  </programme>
+  <programme start="20270106120000 +0100" stop="20270106123000 +0100" channel="Telefriuli.it">
+    <title lang="it">Messede che si tache</title>
+  </programme>
+  <programme start="20270106123000 +0100" stop="20270106124000 +0100" channel="IuniorTV.it">
+    <title lang="it">I BON BON DI LETY</title>
+  </programme>
+  <programme start="20270106123000 +0100" stop="20270106124500 +0100" channel="Telefriuli.it">
+    <title lang="it">Telegiornale FVG – diretta</title>
+  </programme>
+  <programme start="20270106123000 +0100" stop="20270106130000 +0100" channel="RaiItalia.it">
+    <title lang="it">Linea Bianca</title>
+  </programme>
+  <programme start="20270106124000 +0100" stop="20270106130000 +0100" channel="IuniorTV.it">
+    <title lang="it">QUELLI ERAN GIORNI</title>
+  </programme>
+  <programme start="20270106124500 +0100" stop="20270106131500 +0100" channel="Telefriuli.it">
+    <title lang="it">A voi la linea – diretta</title>
+  </programme>
+  <programme start="20270106130000 +0100" stop="20270106133000 +0100" channel="IuniorTV.it">
+    <title lang="it">CARTONI ANIMATI - KABOOM</title>
+  </programme>
+  <programme start="20270106130000 +0100" stop="20270106133000 +0100" channel="RaiItalia.it">
+    <title lang="it">TG2</title>
+  </programme>
+  <programme start="20270106131500 +0100" stop="20270106141500 +0100" channel="Telefriuli.it">
+    <title lang="it">Italpress</title>
+  </programme>
+  <programme start="20270106133000 +0100" stop="20270106134500 +0100" channel="RaiItalia.it">
+    <title lang="it">TG Sport</title>
+  </programme>
+  <programme start="20270106133000 +0100" stop="20270106140000 +0100" channel="IuniorTV.it">
+    <title lang="it">CARTONI ANIMATI - KABOOM</title>
+  </programme>
+  <programme start="20270106134500 +0100" stop="20270106140000 +0100" channel="RaiItalia.it">
+    <title lang="it">Rubriche TG2</title>
+  </programme>
+  <programme start="20270106140000 +0100" stop="20270106143000 +0100" channel="IuniorTV.it">
+    <title lang="it">CARTONI ANIMATI - KABOOM</title>
+  </programme>
+  <programme start="20270106140000 +0100" stop="20270106150000 +0100" channel="RaiItalia.it">
+    <title lang="it">È sempre mezzogiorno</title>
+  </programme>
+  <programme start="20270106141500 +0100" stop="20270106143000 +0100" channel="Telefriuli.it">
+    <title lang="it">Telegiornale FVG</title>
+  </programme>
+  <programme start="20270106143000 +0100" stop="20270106150000 +0100" channel="IuniorTV.it">
+    <title lang="it">CARTONI ANIMATI - KABOOM</title>
+  </programme>
+  <programme start="20270106143000 +0100" stop="20270106160000 +0100" channel="Telefriuli.it">
+    <title lang="it">Lo scrigno</title>
+  </programme>
+  <programme start="20270106150000 +0100" stop="20270106151500 +0100" channel="RaiItalia.it">
+    <title lang="it">TGR Leonardo</title>
+  </programme>
+  <programme start="20270106150000 +0100" stop="20270106160000 +0100" channel="IuniorTV.it">
+    <title lang="it">CARTOONS STORY</title>
+  </programme>
+  <programme start="20270106151500 +0100" stop="20270106154500 +0100" channel="RaiItalia.it">
+    <title lang="it">Via dei Matti numero 0 5ª Stag. 28ª puntata</title>
+  </programme>
+  <programme start="20270106154500 +0100" stop="20270106163000 +0100" channel="RaiItalia.it">
+    <title lang="it">Cartoni Animati</title>
+  </programme>
+  <programme start="20270106160000 +0100" stop="20270106162500 +0100" channel="IuniorTV.it">
+    <title lang="it">TELEFILM STORY</title>
+  </programme>
+  <programme start="20270106160000 +0100" stop="20270106163000 +0100" channel="Telefriuli.it">
+    <title lang="it">Telefruts – cartoni animati</title>
+  </programme>
+  <programme start="20270106162500 +0100" stop="20270106163000 +0100" channel="IuniorTV.it">
+    <title lang="it">AROUND THE MUSIC con NEARCO - INFORMAZIONE</title>
+  </programme>
+  <programme start="20270106163000 +0100" stop="20270106164500 +0100" channel="Telefriuli.it">
+    <title lang="it">Tg flash</title>
+  </programme>
+  <programme start="20270106163000 +0100" stop="20270106170000 +0100" channel="IuniorTV.it">
+    <title lang="it">ORAMUSICA</title>
+  </programme>
+  <programme start="20270106163000 +0100" stop="20270106184500 +0100" channel="RaiItalia.it">
+    <title lang="it">Casa Italia</title>
+  </programme>
+  <programme start="20270106164500 +0100" stop="20270106171500 +0100" channel="Telefriuli.it">
+    <title lang="it">Effemotori</title>
+  </programme>
+  <programme start="20270106170000 +0100" stop="20270106171500 +0100" channel="IuniorTV.it">
+    <title lang="it">DUE CHIACCHIERE CON MARIAGRAZIA CUCCHI - RUBRICA LETTERARIA</title>
+  </programme>
+  <programme start="20270106171500 +0100" stop="20270106180500 +0100" channel="Telefriuli.it">
+    <title lang="it">Rugby Magazine</title>
+  </programme>
+  <programme start="20270106171500 +0100" stop="20270106182500 +0100" channel="IuniorTV.it">
+    <title lang="it">CARTOONS STORY</title>
+  </programme>
+  <programme start="20270106180500 +0100" stop="20270106181500 +0100" channel="Telefriuli.it">
+    <title lang="it">Vaghe Frontiere</title>
+  </programme>
+  <programme start="20270106181500 +0100" stop="20270106190000 +0100" channel="Telefriuli.it">
+    <title lang="it">Sportello Pensionati – diretta</title>
+  </programme>
+  <programme start="20270106182500 +0100" stop="20270106183500 +0100" channel="IuniorTV.it">
+    <title lang="it">I BON BON DI LETY</title>
+  </programme>
+  <programme start="20270106183500 +0100" stop="20270106190000 +0100" channel="IuniorTV.it">
+    <title lang="it">TELEFILM STORY</title>
+  </programme>
+  <programme start="20270106184500 +0100" stop="20270106200000 +0100" channel="RaiItalia.it">
+    <title lang="it">L'Eredità</title>
+  </programme>
+  <programme start="20270106190000 +0100" stop="20270106193000 +0100" channel="IuniorTV.it">
+    <title lang="it">TELEFILM STORY</title>
+  </programme>
+  <programme start="20270106190000 +0100" stop="20270106193000 +0100" channel="Telefriuli.it">
+    <title lang="it">Telegiornale FVG – diretta</title>
+  </programme>
+  <programme start="20270106193000 +0100" stop="20270106193500 +0100" channel="Telefriuli.it">
+    <title lang="it">Sport FVG – diretta</title>
+  </programme>
+  <programme start="20270106193000 +0100" stop="20270106200000 +0100" channel="IuniorTV.it">
+    <title lang="it">SUPER RICHIESTE</title>
+  </programme>
+  <programme start="20270106193500 +0100" stop="20270106194500 +0100" channel="Telefriuli.it">
+    <title lang="it">Meteo</title>
+  </programme>
+  <programme start="20270106194500 +0100" stop="20270106201500 +0100" channel="Telefriuli.it">
+    <title lang="it">Screenshot</title>
+  </programme>
+  <programme start="20270106200000 +0100" stop="20270106203000 +0100" channel="RaiItalia.it">
+    <title lang="it">TG1</title>
+  </programme>
+  <programme start="20270106200000 +0100" stop="20270106210000 +0100" channel="IuniorTV.it">
+    <title lang="it">CARTOONS STORY</title>
+  </programme>
+  <programme start="20270106201500 +0100" stop="20270106204000 +0100" channel="Telefriuli.it">
+    <title lang="it">Telegiornale FVG</title>
+  </programme>
+  <programme start="20270106203000 +0100" stop="20270107000000 +0100" channel="RaiItalia.it">
+    <title lang="it">Intrattenimento: Affari tuoi - Speciale Lotteria Italia</title>
+  </programme>
+  <programme start="20270106204000 +0100" stop="20270106210000 +0100" channel="Telefriuli.it">
+    <title lang="it">Gnovis</title>
+  </programme>
+  <programme start="20270106210000 +0100" stop="20270106213000 +0100" channel="IuniorTV.it">
+    <title lang="it">CARTONI ANIMATI - KABOOM</title>
+  </programme>
+  <programme start="20270106210000 +0100" stop="20270106220000 +0100" channel="Telefriuli.it">
+    <title lang="it">Elettroshock</title>
+  </programme>
+  <programme start="20270106213000 +0100" stop="20270106220000 +0100" channel="IuniorTV.it">
+    <title lang="it">CARTONI ANIMATI - KABOOM</title>
+  </programme>
+  <programme start="20270106220000 +0100" stop="20270106223000 +0100" channel="IuniorTV.it">
+    <title lang="it">CARTONI ANIMATI - KABOOM</title>
+  </programme>
+  <programme start="20270106220000 +0100" stop="20270106223000 +0100" channel="Telefriuli.it">
+    <title lang="it">Telegiornale FVG</title>
+  </programme>
+  <programme start="20270106223000 +0100" stop="20270106230000 +0100" channel="IuniorTV.it">
+    <title lang="it">CARTONI ANIMATI - KABOOM</title>
+  </programme>
+  <programme start="20270106223000 +0100" stop="20270106233000 +0100" channel="Telefriuli.it">
+    <title lang="it">Basket – Fortitudo Bologna Vs UEBCividale</title>
+  </programme>
+  <programme start="20270106230000 +0100" stop="20270106234500 +0100" channel="IuniorTV.it">
+    <title lang="it">CARTOONS STORY</title>
+  </programme>
+  <programme start="20270106234500 +0100" stop="20270107000000 +0100" channel="IuniorTV.it">
+    <title lang="it">I BON BON DI LETY</title>
+  </programme>
+  <programme start="20270107000000 +0100" stop="20270107003000 +0100" channel="IuniorTV.it">
+    <title lang="it">TELEFILM STORY</title>
+  </programme>
+  <programme start="20270107003000 +0100" stop="20270107010000 +0100" channel="IuniorTV.it">
+    <title lang="it">TELEFILM STORY</title>
+  </programme>
+  <programme start="20270107010000 +0100" stop="20270107020000 +0100" channel="IuniorTV.it">
     <title lang="it">LA NOTTE DI IUNIOR TV</title>
   </programme>
 </tv>
